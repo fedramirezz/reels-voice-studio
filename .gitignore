@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Rendered media / scratch (keep small fixtures in examples/)
+output/
+renders/
+*.tmp
+*.part
+/*.mp3
+/*.wav
+/*.mp4
+/*.m4a
+/*.mov
+
+# Local model weights & personal voice library
+models/
+*.onnx
+voices-*.bin
+voice_library.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/settings.local.json

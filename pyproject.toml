@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "reels-voice-studio"
+version = "0.1.0"
+description = "Claude-driven voiceovers for Reels, TikTok and Shorts: pluggable TTS engines, voice presets, effects, beat/caption alignment and music ducking."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["tts", "voiceover", "reels", "tiktok", "mcp", "claude", "elevenlabs", "kokoro"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Multimedia :: Sound/Audio :: Speech",
+  "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+  "numpy>=1.24",
+  "mcp>=1.2",
+]
+
+[project.optional-dependencies]
+local = ["kokoro-onnx>=0.4", "soundfile>=0.12"]
+elevenlabs = ["httpx>=0.27"]
+openai = ["httpx>=0.27"]
+all = ["reels-voice-studio[local,elevenlabs,openai]"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+rvs = "reels_voice_studio.cli:main"
+rvs-mcp = "reels_voice_studio.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/reels_voice_studio"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 160
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+ignore = ["E701", "E731", "B905"]

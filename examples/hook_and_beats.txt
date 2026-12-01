@@ -1,0 +1,11 @@
+# A 3-beat Reels hook. Each [beat] lands the next line on the music's next beat.
+@cast NARRATOR = deadpan_documentary
+@cast COACH = energetic_coach+excited
+
+[NARRATOR pause_after=0.3s]: This is Gary. Gary has not been to the gym in four hundred days.
+[beat]
+[COACH]: Today… [pause 0.4s] that changes.
+[beat]
+[NARRATOR slow]: Gary has already sat down.
+[beat]
+[COACH shouting speed=1.15]: GET UP, GARY!

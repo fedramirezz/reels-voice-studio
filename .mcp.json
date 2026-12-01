@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reels-voice-studio": {
+      "command": ".venv/bin/python",
+      "args": ["-m", "reels_voice_studio.mcp_server"]
+    }
+  }
+}
