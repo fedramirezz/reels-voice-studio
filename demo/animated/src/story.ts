@@ -69,8 +69,8 @@ const KEYS: Key[] = [
 const KICKS: [number, number][] = [[La(2) + 1, 0.05], [W(3, "calm"), 0.03], [La(6) + 1, 0.035], [La(7) + 1, 0.03], [La(11) + 2, 0.04]];
 export const FLASH_AT = La(1);
 
-const creep = (c: Cam, frames: number, rate = 0.0022): Cam => {
-  const k = 1 - Math.min(0.22, rate * frames);
+const creep = (c: Cam, frames: number, rate = 0.0022, cap = 0.22): Cam => {
+  const k = 1 - Math.min(cap, rate * frames);
   return { ...c, pos: lerp3(c.look, c.pos, k) };
 };
 
@@ -78,7 +78,7 @@ export const camAt = (f: number): Cam & { cInf: number; focus: V3 } => {
   let i = 0;
   while (i + 1 < KEYS.length && KEYS[i + 1].f <= f) i++;
   const k = KEYS[i];
-  let cam = creep(k.cam, f - k.f, k.cInf >= 12 ? 0.0028 : 0.0018);
+  let cam = creep(k.cam, f - k.f, k.cInf >= 12 ? 0.0028 : 0.0018, i === KEYS.length - 1 ? 0.4 : 0.22); // last shot keeps creeping to the end
   let cInf = k.cInf;
   if (k.glide && i > 0 && f < k.f + k.glide) {
     const p = KEYS[i - 1], from = creep(p.cam, k.f - p.f), t = k.orbit ? smooth((f - k.f) / k.glide) : easeOut((f - k.f) / k.glide);
