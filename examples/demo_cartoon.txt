@@ -1,0 +1,23 @@
+# Voiceover for the animated cartoon demo (demo/animated). One fast narrator plus the voices Maya summons.
+# Story formula: paradox hook -> setting -> escalation -> mystery beat -> "You see," -> ironic payoff.
+@cast NARR = narrator speed=1.22
+@cast HYPE = hype_announcer
+@cast DOC = deadpan_documentary
+@cast PIRATE = narrator+pirate
+@cast ROBOT = robot_voice
+@cast ASTRO = narrator+astronaut
+@cast VILLAIN = villain
+@gap 0.08
+
+[NARR]: Maya posts a video every single day, and she has never once recorded her own voice.
+[NARR]: Tonight she needs a narrator, so she types one line to Claude.
+[HYPE]: This is the greatest video of all time!
+[NARR]: Too loud. She asks for calm.
+[DOC]: Here we observe a creator. Out of ideas. Again.
+[NARR]: Rude. So she asks for something weirder.
+[PIRATE]: Arr, a pirate, at yer service!
+[ROBOT]: Beep. Fifty-two effects loaded.
+[ASTRO]: Houston, the music just ducked under my voice.
+[NARR]: Wait. Where are they all coming from?
+[NARR]: You see, every voice is just text, a style and a few effects, mixed on the beat.
+[VILLAIN]: Maya never recorded a word. Now she can't get us to leave.

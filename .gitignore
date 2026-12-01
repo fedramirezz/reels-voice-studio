@@ -41,3 +41,9 @@ Thumbs.db
 .idea/
 .vscode/
 .claude/settings.local.json
+
+# animated demo (Node / Remotion)
+node_modules/
+demo/animated/build/
+demo/animated/out/
+demo/animated/public/*.wav
