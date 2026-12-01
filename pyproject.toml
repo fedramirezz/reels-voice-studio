@@ -25,6 +25,7 @@ local = ["kokoro-onnx>=0.4", "soundfile>=0.12"]
 elevenlabs = ["httpx>=0.27"]
 openai = ["httpx>=0.27"]
 all = ["reels-voice-studio[local,elevenlabs,openai]"]
+demo = ["pillow>=10"]
 dev = ["pytest>=8", "ruff>=0.5"]
 
 [project.scripts]

@@ -1,0 +1,28 @@
+# The script for the demo Reel (scripts/make_demo.py). Every line snaps to the beat.
+@cast HOST = hype_announcer
+@cast DOC = deadpan_documentary
+@cast COACH = energetic_coach+excited
+@cast CAPTAIN = narrator+pirate
+@cast BOT = robot_voice
+@cast HOUSTON = narrator+astronaut
+@cast VILLAIN = villain
+@cast STORY = warm_storyteller
+@gap 0.15
+
+[HOST]: Every voice in this video was made by Claude.
+[beat]
+[DOC]: Here we observe a creator. Out of voiceover ideas. Again.
+[beat]
+[COACH]: Not anymore! Twenty Reels voices. Forty-four moods and characters.
+[beat]
+[CAPTAIN]: Arr. It even does pirates.
+[beat]
+[BOT]: Fifty-two audio effects. Beep boop.
+[beat]
+[HOUSTON]: Houston, the music ducks under every line.
+[beat]
+[VILLAIN]: And every line… [pause 0.4s] lands on the beat.
+[beat]
+[STORY]: Runs free and offline, or plug in ElevenLabs and OpenAI.
+[beat]
+[HOST]: Reels Voice Studio. Just ask Claude.
