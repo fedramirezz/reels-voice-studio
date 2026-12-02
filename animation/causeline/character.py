@@ -224,7 +224,7 @@ def _cheek_puff_key(body, base: mh.BaseMesh):
             sk_closed.data[i].co = Vector(t)
 
 
-def build(skin_tone=(0.50, 0.29, 0.19), shirt=(0.11, 0.12, 0.13), jeans=(0.05, 0.08, 0.15), hair=(0.05, 0.035, 0.025),
+def build(skin_tone=(0.56, 0.29, 0.165), shirt=(0.11, 0.12, 0.13), jeans=(0.05, 0.08, 0.15), hair=(0.05, 0.035, 0.025),
           iris=(0.20, 0.12, 0.06), name="Man", lift=True, mat_prefix="") -> Character:
     base = mh.load()
     rig = _build_rig(base)
