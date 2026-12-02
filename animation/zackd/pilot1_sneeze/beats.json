@@ -1,0 +1,247 @@
+{
+ "project_name": "pilot1_sneeze",
+ "topic": "Man tears his windpipe holding in a sneeze",
+ "aspect_ratio": "9:16",
+ "style_preset": "zackd_3d_stylized",
+ "narrator_voice": "elevenlabs_ryan (assets/pilot1/vo.mp3)",
+ "character_sheets_required": [
+  "man_turnaround",
+  "neck_airway_cross_section"
+ ],
+ "character_sheet_prompts": {
+  "man_turnaround": "Orthographic 3D character turnaround sheet, front view, side profile view, and 3/4 angle view of a stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey crew-neck t-shirt, blue jeans, stylized 3D digital art style, smooth plasticine shader, clean light grey background, octane render, studio lighting, zero shadows.",
+  "neck_airway_cross_section": "3D medical model turnaround sheet, front view and cross-section cutaway view of a human neck showing the windpipe (trachea) with white C-shaped cartilage rings, the larynx, and the esophagus behind it, semi-translucent glossy pink tissue inside a translucent skin silhouette, bright interior lighting, clean background, high contrast specular highlights."
+ },
+ "beats": [
+  {
+   "beat_id": "beat_1",
+   "narration": "This man just tore a hole in his own windpipe.",
+   "hook": true,
+   "shots": [
+    {
+     "shot_id": "beat_1_a",
+     "type": "wide",
+     "duration_sec": 3.25,
+     "scene_description": "Close-up of the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt, his neck shown as a semi-transparent x-ray revealing his pink windpipe with white cartilage rings and a small glowing red tear in it, he looks shocked",
+     "motion_prompt": "slow push-in toward the glowing red tear in the windpipe, the man swallows nervously",
+     "camera_move": "push_in",
+     "character_refs": [
+      "man_turnaround",
+      "neck_airway_cross_section"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_2",
+   "narration": "And all he did was hold in a sneeze.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_2_a",
+     "type": "medium",
+     "duration_sec": 2.875,
+     "scene_description": "the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt sitting in a car, face scrunched, eyes squinting, about to sneeze, holding the steering wheel",
+     "motion_prompt": "his face tightens and his head tilts back as a sneeze builds, eyes squeeze shut",
+     "camera_move": "static",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_3",
+   "narration": "He was driving, hay fever flaring, when the sneeze hit.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_3_a",
+     "type": "wide",
+     "duration_sec": 3.792,
+     "scene_description": "the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt driving a car on a sunny road, red watery eyes and a red nose from hay fever, yellow pollen floating in the air inside the car, trees passing outside the window",
+     "motion_prompt": "trees slide past the window, pollen drifts in the sunlight, his nose twitches",
+     "camera_move": "pan_right",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_4",
+   "narration": "So he pinched his nose shut and clamped his mouth closed.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_4_a",
+     "type": "close_up",
+     "duration_sec": 3.583,
+     "scene_description": "Extreme close-up of the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt pinching his nose shut with two fingers and clamping his lips tightly closed, cheeks puffed, while driving",
+     "motion_prompt": "he pinches his nose and presses his lips shut, cheeks puff out with trapped air, slow push-in",
+     "camera_move": "push_in",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_5",
+   "narration": "A sneeze is a reflex. Air blasts upward, and it has to go somewhere.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_5_a",
+     "type": "macro_cross_section",
+     "duration_sec": 5.25,
+     "scene_description": "Anatomical 3D cutaway of a man's chest and throat, glowing blue streams of air rushing upward from the lungs through the windpipe toward the head",
+     "motion_prompt": "bright blue air streams blast upward from the lungs through the windpipe, camera tilts up following them",
+     "camera_move": "tilt_up",
+     "character_refs": [
+      "neck_airway_cross_section"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_6",
+   "narration": "With every exit sealed, pressure in his airway spiked up to 20 times higher than normal.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_6_a",
+     "type": "macro_cross_section",
+     "duration_sec": 5.667,
+     "scene_description": "Anatomical 3D cutaway of the head and throat, the nose pinched shut and the mouth sealed, compressed glowing blue air bouncing back and swelling the windpipe, pressure building, red warning glow",
+     "motion_prompt": "trapped blue air bounces off the sealed nose and mouth and the windpipe walls bulge outward, pulsing with pressure",
+     "camera_move": "static",
+     "character_refs": [
+      "neck_airway_cross_section"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_7",
+   "narration": "The weakest point gave way. A 2-millimeter tear, straight through his trachea.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_7_a",
+     "type": "macro",
+     "duration_sec": 5.333,
+     "scene_description": "Extreme macro of the pink windpipe wall with white cartilage rings, a 2-millimeter tear ripping open between two rings, red glow at the tear edges, dark studio background",
+     "motion_prompt": "the windpipe wall stretches and a small tear rips open between two cartilage rings, crash zoom into the tear",
+     "camera_move": "push_in",
+     "character_refs": [
+      "neck_airway_cross_section"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_8",
+   "narration": "Air leaked out of his windpipe and spread under the skin of his neck.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_8_a",
+     "type": "macro_cross_section",
+     "duration_sec": 3.792,
+     "scene_description": "Side view of the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt's neck as a semi-transparent x-ray, small glowing blue air bubbles leaking out of a tear in the windpipe and spreading under the skin of the neck",
+     "motion_prompt": "small blue bubbles leak out of the tear and spread outward beneath the skin of the neck",
+     "camera_move": "pan_left",
+     "character_refs": [
+      "man_turnaround",
+      "neck_airway_cross_section"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_9",
+   "narration": "When doctors pressed on it, they could hear it crackle.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_9_a",
+     "type": "close_up",
+     "duration_sec": 3.167,
+     "scene_description": "A stylized 3D doctor in a white coat pressing two fingers gently on the side of the neck of the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt, who sits on a hospital bed",
+     "motion_prompt": "the doctor presses gently on the neck and the skin crackles, tiny bubbles visible faintly under the skin",
+     "camera_move": "static",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_10",
+   "narration": "He got lucky. No surgery, just two days in hospital.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_10_a",
+     "type": "wide",
+     "duration_sec": 3.75,
+     "scene_description": "the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt lying in a hospital bed in a hospital gown, relieved, a heart-rate monitor beside the bed showing a green line, soft light",
+     "motion_prompt": "the man relaxes into the pillow, the heart monitor line moves steadily, slow pull-out",
+     "camera_move": "pull_out",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_11",
+   "narration": "Doctors called it the first known case. And that same pressure can burst eardrums.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_11_a",
+     "type": "macro_cross_section",
+     "duration_sec": 5.083,
+     "scene_description": "Anatomical 3D cutaway of a human ear, the ear canal, the eardrum bulging outward under pressure, the cochlea and eustachian tube, glowing red warning on the eardrum",
+     "motion_prompt": "the eardrum bulges outward and trembles under pressure, slow push-in",
+     "camera_move": "push_in",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": true
+    }
+   ]
+  },
+  {
+   "beat_id": "beat_12",
+   "narration": "So next time a sneeze is coming... let it out. Because this man didn't.",
+   "hook": false,
+   "shots": [
+    {
+     "shot_id": "beat_12_a",
+     "type": "close_up",
+     "duration_sec": 5.875,
+     "scene_description": "Close-up of the same stylized 3D man in his early 30s, light-brown skin, short dark hair, light stubble, dark grey t-shirt sitting in a car, about to sneeze, with his neck shown as a faint semi-transparent x-ray revealing the windpipe",
+     "motion_prompt": "he inhales sharply, about to sneeze, slow push-in on his face",
+     "camera_move": "push_in",
+     "character_refs": [
+      "man_turnaround"
+     ],
+     "zoom_impact": false
+    }
+   ]
+  }
+ ]
+}

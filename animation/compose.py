@@ -188,20 +188,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     out_ass.write_text(head + "\n".join(ev) + "\n")
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("episode")
-    ap.add_argument("--renders", default=str(HERE.parent / "renders"))
-    ap.add_argument("--vo", default="")
-    args = ap.parse_args()
-    ep, edit, timing, shots = load(args.episode)
-    renders = Path(args.renders) / args.episode
-    out = renders
-    vo = Path(args.vo) if args.vo else HERE / "assets" / args.episode.split("_")[0] / "vo.mp3"
-    total_frames = sum(s["frames"] for s in shots)
-    total_s = total_frames / FPS
-    pic = out / "_picture.mp4"
-    build_picture(renders, shots, pic)
+def finish(episode, pic, out, vo=""):
+    """Voice + SFX + bed + captions over a finished picture track -> <episode>_captioned.mp4 / _clean.mp4."""
+    ep, edit, timing, shots = load(episode)
+    vo = Path(vo) if vo else HERE / "assets" / episode.split("_")[0] / "vo.mp3"
+    total_s = sum(s["frames"] for s in shots) / FPS
     wav = out / "_mix.wav"
     build_sound(ep, edit, timing, total_s, vo, wav)
     src = (ep / "shots.py").read_text()
@@ -210,12 +201,25 @@ def main():
     captions(edit, timing, firsts, ass)
     fonts = HERE / ".cache" / "fonts"
     for tag, vf in (("captioned", f"ass={ass}:fontsdir={fonts}"), ("clean", "null")):
-        final = out / f"{args.episode}_{tag}.mp4"
+        final = out / f"{episode}_{tag}.mp4"
         run(["ffmpeg", "-v", "error", "-y", "-i", pic, "-i", wav, "-filter_complex",
              f"[0:v]{vf}[v];[1:a]acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-14:TP=-1.0:LRA=9[a]",
              "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "17", "-preset", "medium", "-pix_fmt", "yuv420p",
              "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-movflags", "+faststart", "-shortest", final])
         print("wrote", final)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("episode")
+    ap.add_argument("--renders", default=str(HERE.parent / "renders"))
+    ap.add_argument("--vo", default="")
+    args = ap.parse_args()
+    _, _, _, shots = load(args.episode)
+    out = Path(args.renders) / args.episode
+    pic = out / "_picture.mp4"
+    build_picture(out, shots, pic)
+    finish(args.episode, pic, out, args.vo)
 
 
 if __name__ == "__main__":

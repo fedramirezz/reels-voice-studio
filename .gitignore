@@ -47,3 +47,10 @@ animation/.cache/
 animation/.venv/
 .cache/
 previews/
+zackd/*/characters/
+zackd/*/keyframes/
+zackd/*/clips/
+zackd/*/edit/
+zackd/*/*.mp4
+zackd/*/_mix.wav
+zackd/*/captions.ass
