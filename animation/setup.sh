@@ -8,7 +8,7 @@ PY=${PYTHON:-python3}
 # bpy wheels need the matching Python (bpy 5.x -> Python 3.13). Check: python3 --version
 if [ ! -d .venv ]; then "$PY" -m venv .venv; fi
 .venv/bin/pip install -q --upgrade pip
-.venv/bin/pip install -q bpy numpy
+.venv/bin/pip install -q bpy numpy requests
 .venv/bin/python -c "import bpy; print('Blender', bpy.app.version_string)"
 
 # MakeHuman base mesh, skeleton, skin weights and body-shape targets (all CC0)
