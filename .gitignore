@@ -41,3 +41,8 @@ Thumbs.db
 .idea/
 .vscode/
 .claude/settings.local.json
+
+# Animation pipeline caches (downloaded assets, test renders)
+animation/.cache/
+animation/.venv/
+.cache/
